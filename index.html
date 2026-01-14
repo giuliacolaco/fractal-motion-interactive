@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Audiovisual System</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- p5.js and p5.sound -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/p5.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/p5.js/1.9.0/addons/p5.sound.min.js"></script>
+
+    <!-- MediaPipe Hands -->
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/control_utils/control_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands/hands.js" crossorigin="anonymous"></script>
+
+    <!-- Project Scripts -->
+    <script src="js/AudioManager.js"></script>
+    <script src="js/VisionManager.js"></script>
+    <script src="js/FractalRenderer.js"></script>
+    <script src="js/sketch.js"></script>
+</head>
+<body>
+    <div id="loading" class="loading-overlay">
+        <p>Loading System...</p>
+        <p class="subtext">Allow Camera Access when prompted.</p>
+    </div>
+    <div id="controls" class="controls-overlay">
+        <button id="playBtn">Play Audio</button>
+        <input type="file" id="audioInput" accept="audio/*">
+    </div>
+</body>
+</html>
